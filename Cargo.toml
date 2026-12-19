@@ -1,0 +1,11 @@
+[package]
+name = "falala"
+version = "0.1.0"
+edition = "2024"
+publish = false
+[dependencies]
+gpui = "0.3"
+gpui_platform = {version="0.3",features=["runtime_shaders","font-kit"]}
+rusqlite = "0.37"
+[profile.dev]
+debug = 0
